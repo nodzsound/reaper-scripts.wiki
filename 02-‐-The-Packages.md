@@ -19,3 +19,10 @@ The following paste options are available:
 * **nodzsound-Paste_Item_Properties_ALL:** Pastes all mentioned properties of the source item to the target item.
 
 > **IMPORTANT:** Pitch and Playrate are take properties. They are copied from the currently active take within the source item and pasted to the currently active take within the target item.
+
+### Multiple sources and targets
+You can copy properties from multiple items to multiple items. Here is how it works: 
+1. If the amount of source items(s) and target items(t) are equal, the properties will be pasted 1:1. Example: 
+ `s1 -> t1 / s2 -> t2 / s3 -> t3`
+2. If the amount of source items (s) is smaller than the amount of target items, the script will cycle through the source items until all target items have received new properties. Example: `s1 -> t1 / s1 -> t2 / s1 -> t3`
+3. If the amount of source items (s) is higher than the amount of target items (t), the script will only use the properties of as many source items as there are target items. Example: `s1 -> t1 / s2 -> t2 / s3 -> XX`
