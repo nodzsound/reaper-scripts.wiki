@@ -1,1 +1,1 @@
-Please report any issues to reapack@nico-dilz.com
+Please report any issues in the issues section of this repository.
