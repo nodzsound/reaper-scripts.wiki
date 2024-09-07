@@ -1,5 +1,5 @@
 # a) Copy Item Properties
-This script collection was suggested by a member of [Airwiggles](https://airwiggles.com). You can use these scripts to copy item properties from one item to another. The following properties are supported: 
+This script collection was suggested by a member of [Airwiggles](https://www.airwiggles.com). You can use these scripts to copy item properties from one item to another. The following properties are supported: 
 * Item Length
 * Item Fade-In
 * Item Fade-Out 
